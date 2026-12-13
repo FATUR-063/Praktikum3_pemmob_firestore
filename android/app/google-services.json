@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "336032401831",
+    "project_id": "pemmob-prak4-todolist",
+    "storage_bucket": "pemmob-prak4-todolist.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:336032401831:android:1b0ae31a130faf06eece82",
+        "android_client_info": {
+          "package_name": "com.example.todo_firestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBJYJr093Q34ZVOcvxlDekR2ICSt9F0jg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
